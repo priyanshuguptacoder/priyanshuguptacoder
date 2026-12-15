@@ -10,12 +10,12 @@
 
 🎓 Computer Science & Engineering undergraduate at **NIT Jalandhar**  
 💻 Building full-stack production systems with **React, Node.js, Express, MongoDB, GraphQL, and real-time technologies**  
-🧠 Solved **1500+ DSA/CP problems** across coding platforms  
+🧠 Solved **1600+ DSA/CP problems** across coding platforms  
 🏅 **LeetCode: 1980 · Knight · Top 3%**  
-💠 **Codeforces: 1485 · Specialist**  
-🏆 **CodeChef: 1645 · 3-Star**                                                                                                                  
-🏅 **AtCoder: 560 · 🟤-Coder** 
-🔥 **280+ day coding streak** · **285 active coding days**
+💠 **Codeforces: 1609 · Expert**  
+🏆 **CodeChef: 1687 · 3-Star**                                                                                                                  
+🏅 **AtCoder: 886 · 🟤-Coder** 
+🔥 **325+ day coding streak** · **320 active coding days**
 
 Focused on **backend/full-stack engineering, DSA, competitive programming, AI-powered applications, and open source**.
 
